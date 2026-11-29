@@ -1,18 +1,18 @@
 [
   {
-    "datetime": 1795181585,
+    "datetime": 1795934452,
     "files": [
       {
-        "filename": "lineage-24.0-20261120-UNOFFICIAL-panther.zip",
+        "filename": "lineage-24.0-20261129-UNOFFICIAL-panther.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "sha256": "342211ecfd3b0fb6ed830b0b74c0980a0329a813bd93bacfbec045217282bcf4",
-        "size": 1552547631,
-        "url": "https://github.com/lineage-panther/panther-release-24.0/releases/download/24.0-20261121/lineage-24.0-20261120-UNOFFICIAL-panther.zip",
-        "ota_property_files": "payload_metadata.bin:4960:145480,payload.bin:4960:1552539177,payload_properties.txt:1552544195:156,apex_info.pb:2086:1684,care_map.pb:3817:1096,metadata:69:677,metadata.pb:814:1224                        "
+        "sha256": "7f75dd05c7de5ffcf4b33627dd3cd8bd05293d476b89e865f4b9ac060ddb7f60",
+        "size": 1552472814,
+        "url": "https://github.com/lineage-panther/panther-release-24.0/releases/download/24.0-beta-20261129/lineage-24.0-20261129-UNOFFICIAL-panther.zip",
+        "ota_property_files": "payload_metadata.bin:4960:145478,payload.bin:4960:1552464360,payload_properties.txt:1552469378:156,apex_info.pb:2086:1684,care_map.pb:3817:1096,metadata:69:677,metadata.pb:814:1224                        "
       }
     ],
     "type": "UNOFFICIAL",
-    "version": "LineageOS 24.0 STABLE - 24.0-20261121"
+    "version": "LineageOS 24.0 BETA PRE-RELEASE (UNTESTED) - 24.0-beta-20261129"
   }
 ]
